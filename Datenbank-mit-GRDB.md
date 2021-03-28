@@ -1,4 +1,4 @@
-# GRDB
+# Datenbank mit GRDB
 
 ## Schritt 1: Zunächst eine möglichst minimale App mit GRDB
 
