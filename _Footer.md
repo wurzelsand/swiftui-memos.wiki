@@ -1,0 +1,1 @@
+<a><img src="images/coffee.jpg"></a>
